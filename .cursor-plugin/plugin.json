@@ -1,0 +1,23 @@
+{
+  "name": "spectremcp",
+  "displayName": "SpectreMCP",
+  "version": "1.0.0",
+  "description": "Bulk LinkedIn research in Claude: search people, companies and jobs without connecting your own LinkedIn account. 150 free credits.",
+  "author": {
+    "name": "ethrealSpectre",
+    "url": "https://github.com/ethrealSpectre"
+  },
+  "license": "MIT",
+  "homepage": "https://spectremcp.site?utm_source=cursor-directory&utm_medium=directory",
+  "repository": "https://github.com/ethrealSpectre/spectremcp-mcp",
+  "keywords": [
+    "linkedin",
+    "crm",
+    "recruiting",
+    "sales",
+    "people-search",
+    "company-search",
+    "job-search",
+    "mcp"
+  ]
+}
